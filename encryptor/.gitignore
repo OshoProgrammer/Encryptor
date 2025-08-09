@@ -1,0 +1,14 @@
+# Rust build files
+/target/
+
+# Ignore editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# MacOS files
+.DS_Store
+
+# Backup files
+*~

@@ -1,0 +1,14 @@
+[package]
+name = "encryptor"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+chacha20poly1305 = { version = "0.10", features = ["alloc"] }
+rand_core = "0.6"
+base64 = "0.21"
+aes-gcm = "0.10"
+aes = "0.8"
+rand = "0.8"
+thiserror = "1.0"
+
